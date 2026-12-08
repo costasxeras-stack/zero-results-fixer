@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1] (8 December 2026)
+
+### Added
+- Screenshots of all six workflows in [docs/screenshots/workflows](docs/screenshots/workflows/README.md).
+
+Workflows are unchanged.
+
 ## [0.3.0] (22 November 2026)
 
 ### Changed

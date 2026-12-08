@@ -2,11 +2,13 @@
 
 **An n8n workflow that finds shop searches with no results, has Claude explain why and propose a fix, tests the fix, and lets a person approve it before anything changes.**
 
-**Current version:** 0.3.0
+**Current version:** 0.3.1
 
 ![Weekly scan workflow in n8n](docs/screenshots/01-weekly-scan.png)
 
 Demo video (41 seconds, recorded in n8n Cloud): [kostasxeras.com/projects/zero-results-fixer.html#demo](https://kostasxeras.com/projects/zero-results-fixer.html#demo)
+
+[Screenshots of all six workflows](docs/screenshots/workflows/README.md)
 
 ## Why this exists
 
